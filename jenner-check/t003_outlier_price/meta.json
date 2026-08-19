@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_outlier_price",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "12804d6e8d987d8fb2e25565f51e1f150e0d7a56",
+  "source_commit": "39aaa245218921e78ac244d2143cd4dd13f1c206",
+  "notes": "Lines 22-51 of the source: the price IQR-fence outlier pass (PROC UNIVARIATE OUTPUT OUT= -> IF _N_=1 THEN SET -> IQR/LowerBound/UpperBound fence -> PROC PRINT), the template the report repeats across 16 variables. Original reads m_data.house; substituted the same 26-row synthetic sample as t001/t002, seeded with two deliberate high-price rows so the fence has real outliers to catch (correctly flags obs 6 and 26). DATA/PROC logic unchanged."
+}
