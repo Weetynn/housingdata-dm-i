@@ -1,0 +1,2963 @@
+                                                The UNIVARIATE Procedure
+                                                     Variable:  id
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                  6125616127.192307    Sum Observations      159266019307.000000
+Std Deviation         2788699059.659623    Variance              7776842445346465792.000000
+Skewness                    0.051525    Kurtosis                   -1.137951
+Uncorrected SS        1170023557514342301696.000000    Corrected SS          194421061133661634560.000000
+Coeff Variation            45.525201    Std Error Mean        546908881.643933
+
+                      Basic Statistical Measures                      
+
+Location                     Variability                              
+--------  -----------------  -------------  --------------------------
+Mean      6125616127.192307  Std Deviation           2788699059.659623
+Median    5861343720.000000  Variance       7776842445346465792.000000
+Mode                      .  Range                   8661740051.000000
+
+  Quantiles (Definition 5)   
+
+Quantile             Estimate
+----------  -----------------
+0% Min      1338258951.000000
+1%          1338258951.000000
+5%          2064746525.000000
+10%         2351531223.000000
+25% Q1      3746317213.000000
+50% Median  5861343720.000000
+75% Q3      9080621072.000000
+90%         9986353481.000000
+95%         9999999001.000000
+99%         9999999002.000000
+100% Max    9999999002.000000
+
+                  Extreme Observations                  
+
+          Lowest                       Highest
+            Value       Obs              Value       Obs
+-----------------  --------  -----------------  --------
+1338258951.000000         8  9896606039.000000         4
+2064746525.000000         9  9928378856.000000         3
+2351531223.000000         5  9986353481.000000        16
+2811967841.000000        11  9999999001.000000        25
+3030106617.000000        10  9999999002.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.20043    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                   635418.230769    Sum Observations      16520874.000000
+Std Deviation          376941.579261    Variance              142084954175.944611
+Skewness                    3.027703    Kurtosis                   11.980773
+Uncorrected SS        14049788382240.000000    Corrected SS          3552123854398.615234
+Coeff Variation            59.321807    Std Error Mean          73924.325698
+
+                Basic Statistical Measures                 
+
+Location                 Variability                       
+--------  -------------  -------------  -------------------
+Mean      635418.230769  Std Deviation        376941.579261
+Median    549776.500000  Variance       142084954175.944611
+Mode                  .  Range               1958032.000000
+
+ Quantiles (Definition 5) 
+
+Quantile          Estimate
+----------  --------------
+0% Min       241968.000000
+1%           241968.000000
+5%           294607.000000
+10%          323079.000000
+25% Q1       454495.000000
+50% Median   549776.500000
+75% Q3       671664.000000
+90%          967016.000000
+95%         1038325.000000
+99%         2200000.000000
+100% Max    2200000.000000
+
+              Extreme Observations               
+
+        Lowest                   Highest
+        Value       Obs           Value       Obs
+-------------  --------  --------------  --------
+241968.000000        20   836720.000000        11
+294607.000000        23   872371.000000        14
+323079.000000        16   967016.000000         4
+346738.000000        13  1038325.000000         6
+361621.000000        10  2200000.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.595523    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  bedrooms
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        3.500000    Sum Observations           91.000000
+Std Deviation               1.581139    Variance                    2.500000
+Skewness                    0.920855    Kurtosis                    1.467409
+Uncorrected SS            381.000000    Corrected SS               62.500000
+Coeff Variation            45.175395    Std Error Mean              0.310087
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.500000  Std Deviation  1.581139
+Median    3.000000  Variance       2.500000
+Mode      3.000000  Range          7.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         2.000000
+25% Q1      3.000000
+50% Median  3.000000
+75% Q3      4.000000
+90%         6.000000
+95%         6.000000
+99%         8.000000
+100% Max    8.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         9  5.000000         7
+1.000000        20  5.000000        12
+2.000000         8  6.000000         3
+2.000000        14  6.000000        26
+2.000000        15  8.000000        25
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.28716    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  bathrooms
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        2.365385    Sum Observations           61.500000
+Std Deviation               0.825320    Variance                    0.681154
+Skewness                    0.619295    Kurtosis                    0.406092
+Uncorrected SS            162.500000    Corrected SS               17.028846
+Coeff Variation            34.891596    Std Error Mean              0.161859
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.365385  Std Deviation  0.825320
+Median    2.250000  Variance       0.681154
+Mode      1.750000  Range          3.500000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.500000
+25% Q1      1.750000
+50% Median  2.250000
+75% Q3      3.000000
+90%         3.500000
+95%         3.500000
+99%         4.500000
+100% Max    4.500000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000        14  3.000000        25
+1.000000        16  3.500000        12
+1.500000        11  3.500000        23
+1.750000         4  3.500000        24
+1.750000         5  4.500000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.61389    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  sqft_living
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                     2657.923077    Sum Observations        69106.000000
+Std Deviation            1524.560735    Variance              2324285.433846
+Skewness                    1.307333    Kurtosis                    2.639870
+Uncorrected SS        241785568.000000    Corrected SS          58107135.846154
+Coeff Variation            57.359099    Std Error Mean            298.990959
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      2657.923077  Std Deviation     1524.560735
+Median    2434.000000  Variance       2324285.433846
+Mode                .  Range             6827.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min       613.000000
+1%           613.000000
+5%           629.000000
+10%          926.000000
+25% Q1      1651.000000
+50% Median  2434.000000
+75% Q3      3200.000000
+90%         4386.000000
+95%         5132.000000
+99%         7440.000000
+100% Max    7440.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+ 613.000000        20  4230.000000        11
+ 629.000000        16  4354.000000        14
+ 926.000000        17  4386.000000         4
+1011.000000        23  5132.000000         6
+1372.000000        10  7440.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.889644    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  sqft_lot
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                    58448.884615    Sum Observations      1519671.000000
+Std Deviation           99937.342062    Variance              9987472338.506153
+Skewness                    4.614886    Kurtosis                   22.623457
+Uncorrected SS        338509883395.000000    Corrected SS          249686808462.653839
+Coeff Variation           170.982462    Std Error Mean          19599.325281
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      58448.884615  Std Deviation       99937.342062
+Median    40344.500000  Variance       9987472338.506153
+Mode                 .  Range              531668.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min        1942.000000
+1%            1942.000000
+5%            2504.000000
+10%          10116.000000
+25% Q1       19289.000000
+50% Median   40344.500000
+75% Q3       67768.000000
+90%          74792.000000
+95%          75668.000000
+99%         533610.000000
+100% Max    533610.000000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+ 1942.000000         9   73132.000000        11
+ 2504.000000         6   74060.000000        23
+10116.000000         3   74792.000000        14
+12000.000000        26   75668.000000        13
+13704.000000        10  533610.000000        25
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.982189    Pr > |t|    0.0063
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  floors
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        1.653846    Sum Observations           43.000000
+Std Deviation               0.628796    Variance                    0.395385
+Skewness                    0.800585    Kurtosis                   -0.263091
+Uncorrected SS             81.000000    Corrected SS                9.884615
+Coeff Variation            38.020233    Std Error Mean              0.123317
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.653846  Std Deviation  0.628796
+Median    1.500000  Variance       0.395385
+Mode      1.500000  Range          2.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.000000
+50% Median  1.500000
+75% Q3      2.000000
+90%         2.500000
+95%         3.000000
+99%         3.000000
+100% Max    3.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         1  2.500000        10
+1.000000         3  2.500000        19
+1.000000         6  2.500000        21
+1.000000         9  3.000000         8
+1.000000        11  3.000000        20
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.41133    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  waterfront
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        0.076923    Sum Observations            2.000000
+Std Deviation               0.271746    Variance                    0.073846
+Skewness                    3.373242    Kurtosis                   10.156250
+Uncorrected SS              2.000000    Corrected SS                1.846154
+Coeff Variation           353.270435    Std Error Mean              0.053294
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.076923  Std Deviation  0.271746
+Median    0.000000  Variance       0.073846
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      0.000000
+90%         0.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  0.000000        23
+0.000000         2  0.000000        24
+0.000000         3  0.000000        25
+0.000000         4  1.000000        22
+0.000000         5  1.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  1.443376    Pr > |t|    0.1613
+                                    Sign           M         1    Pr >= |M|   0.5000
+                                    Signed Rank    S       1.5    Pr >= |S|   0.5000
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  view
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        0.846154    Sum Observations           22.000000
+Std Deviation               1.317340    Variance                    1.735385
+Skewness                    1.442839    Kurtosis                    0.871158
+Uncorrected SS             62.000000    Corrected SS               43.384615
+Coeff Variation           155.685634    Std Error Mean              0.258352
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.846154  Std Deviation  1.317340
+Median    0.000000  Variance       1.735385
+Mode      0.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  0.000000
+75% Q3      1.000000
+90%         3.000000
+95%         4.000000
+99%         4.000000
+100% Max    4.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         1  2.000000        19
+0.000000         4  3.000000         8
+0.000000         7  3.000000        10
+0.000000         9  4.000000        24
+0.000000        11  4.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.275202    Pr > |t|    0.0031
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  condition
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        2.846154    Sum Observations           74.000000
+Std Deviation               1.084152    Variance                    1.175385
+Skewness                   -0.079682    Kurtosis                    0.151739
+Uncorrected SS            240.000000    Corrected SS               29.384615
+Coeff Variation            38.091812    Std Error Mean              0.212620
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.846154  Std Deviation  1.084152
+Median    3.000000  Variance       1.175385
+Mode      3.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      2.000000
+50% Median  3.000000
+75% Q3      3.000000
+90%         4.000000
+95%         5.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         2  4.000000         4
+1.000000         3  4.000000         5
+1.000000        11  4.000000        24
+1.000000        19  5.000000         6
+2.000000         8  5.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.38613    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  grade
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        7.961538    Sum Observations          207.000000
+Std Deviation               2.630297    Variance                    6.918462
+Skewness                    0.130871    Kurtosis                   -1.165009
+Uncorrected SS           1821.000000    Corrected SS              172.961538
+Coeff Variation            33.037545    Std Error Mean              0.515844
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      7.961538  Std Deviation  2.630297
+Median    8.000000  Variance       6.918462
+Mode      5.000000  Range          8.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       4.000000
+1%           4.000000
+5%           4.000000
+10%          5.000000
+25% Q1       5.000000
+50% Median   8.000000
+75% Q3      10.000000
+90%         12.000000
+95%         12.000000
+99%         12.000000
+100% Max    12.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+4.000000        10  11.000000        16
+4.000000        18  12.000000         8
+5.000000         2  12.000000        12
+5.000000         9  12.000000        17
+5.000000        13  12.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.43401    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  sqft_above
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                     2146.653846    Sum Observations        55813.000000
+Std Deviation            1218.726087    Variance              1485293.275385
+Skewness                    1.259634    Kurtosis                    2.721280
+Uncorrected SS        156943523.000000    Corrected SS          37132331.884615
+Coeff Variation            56.773293    Std Error Mean            239.011850
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      2146.653846  Std Deviation     1218.726087
+Median    1995.000000  Variance       1485293.275385
+Mode                .  Range             5616.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min       384.000000
+1%           384.000000
+5%           516.000000
+10%          883.000000
+25% Q1      1214.000000
+50% Median  1995.000000
+75% Q3      2819.000000
+90%         3308.000000
+95%         4110.000000
+99%         6000.000000
+100% Max    6000.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+ 384.000000        20  3200.000000        25
+ 516.000000        16  3305.000000        19
+ 883.000000        17  3308.000000         6
+ 930.000000        23  4110.000000         4
+1166.000000        12  6000.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   8.98137    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  sqft_basement
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                      511.269231    Sum Observations        13293.000000
+Std Deviation             517.961972    Variance               268284.604615
+Skewness                    1.285669    Kurtosis                    0.656422
+Uncorrected SS        13503417.000000    Corrected SS          6707115.115385
+Coeff Variation           101.309044    Std Error Mean            101.580700
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      511.269231  Std Deviation     517.961972
+Median    322.000000  Variance       268284.604615
+Mode               .  Range            1824.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min         0.000000
+1%             0.000000
+5%            43.000000
+10%           81.000000
+25% Q1       117.000000
+50% Median   322.000000
+75% Q3       714.000000
+90%         1440.000000
+95%         1511.000000
+99%         1824.000000
+100% Max    1824.000000
+
+           Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs        Value       Obs
+----------  --------  -----------  --------
+  0.000000        25   941.000000         1
+ 43.000000        17  1411.000000        11
+ 81.000000        23  1440.000000        26
+ 91.000000         9  1511.000000        14
+113.000000        16  1824.000000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.033134    Pr > |t|    <.0001
+                                    Sign           M      12.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     162.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  yr_built
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                     1959.961538    Sum Observations        50959.000000
+Std Deviation              30.968992    Variance                  959.078462
+Skewness                    0.098951    Kurtosis                   -0.967167
+Uncorrected SS        99901657.000000    Corrected SS            23976.961538
+Coeff Variation             1.580082    Std Error Mean              6.073519
+
+           Basic Statistical Measures           
+
+Location               Variability              
+--------  -----------  -------------  ----------
+Mean      1959.961538  Std Deviation   30.968992
+Median    1954.500000  Variance       959.078462
+Mode      1955.000000  Range          104.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      1909.000000
+1%          1909.000000
+5%          1911.000000
+10%         1914.000000
+25% Q1      1940.000000
+50% Median  1954.500000
+75% Q3      1985.000000
+90%         2006.000000
+95%         2010.000000
+99%         2013.000000
+100% Max    2013.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+1909.000000        24  1991.000000        15
+1911.000000         1  1999.000000         4
+1914.000000         7  2006.000000        21
+1925.000000        26  2010.000000         9
+1928.000000        18  2013.000000        22
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  322.7061    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  yr_renovated
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                      307.500000    Sum Observations         7995.000000
+Std Deviation             735.445185    Variance               540879.620000
+Skewness                    2.038485    Kurtosis                    2.329262
+Uncorrected SS        15980453.000000    Corrected SS          13521990.500000
+Coeff Variation           239.169166    Std Error Mean            144.232667
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      307.500000  Std Deviation     735.445185
+Median      0.000000  Variance       540879.620000
+Mode        0.000000  Range            2010.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min         0.000000
+1%             0.000000
+5%             0.000000
+10%            0.000000
+25% Q1         0.000000
+50% Median     0.000000
+75% Q3         0.000000
+90%         1998.000000
+95%         2005.000000
+99%         2010.000000
+100% Max    2010.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+   Value       Obs        Value       Obs
+--------  --------  -----------  --------
+0.000000         1     0.000000        26
+0.000000         2  1982.000000         4
+0.000000         3  1998.000000        21
+0.000000         5  2005.000000        10
+0.000000         6  2010.000000        12
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.131972    Pr > |t|    0.0430
+                                    Sign           M         2    Pr >= |M|   0.1250
+                                    Signed Rank    S         5    Pr >= |S|   0.1250
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  zipcode
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                    98079.653846    Sum Observations      2550071.000000
+Std Deviation              59.419823    Variance                 3530.715385
+Skewness                    0.879949    Kurtosis                   -0.316930
+Uncorrected SS        250110169231.000000    Corrected SS            88267.884615
+Coeff Variation             0.060583    Std Error Mean             11.653186
+
+            Basic Statistical Measures            
+
+Location                Variability               
+--------  ------------  -------------  -----------
+Mean      98079.653846  Std Deviation    59.419823
+Median    98052.500000  Variance       3530.715385
+Mode      98033.000000  Range           194.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min      98004.000000
+1%          98004.000000
+5%          98019.000000
+10%         98022.000000
+25% Q1      98033.000000
+50% Median  98052.500000
+75% Q3      98115.000000
+90%         98198.000000
+95%         98198.000000
+99%         98198.000000
+100% Max    98198.000000
+
+             Extreme Observations             
+
+        Lowest                 Highest
+       Value       Obs         Value       Obs
+------------  --------  ------------  --------
+98004.000000        26  98126.000000         4
+98019.000000         6  98168.000000        11
+98022.000000        13  98198.000000         7
+98022.000000        25  98198.000000        14
+98033.000000         1  98198.000000        18
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8416.553    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  lat
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                       47.452638    Sum Observations         1233.768600
+Std Deviation               0.182651    Variance                    0.033362
+Skewness                    0.348744    Kurtosis                   -1.004937
+Uncorrected SS          58546.409359    Corrected SS                0.834038
+Coeff Variation             0.384913    Std Error Mean              0.035821
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      47.452638  Std Deviation  0.182651
+Median    47.411750  Variance       0.033362
+Mode              .  Range          0.596700
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      47.174100
+1%          47.174100
+5%          47.197400
+10%         47.210000
+25% Q1      47.316600
+50% Median  47.411750
+75% Q3      47.602600
+90%         47.738900
+95%         47.750900
+99%         47.770800
+100% Max    47.770800
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+47.174100        19  47.675500         3
+47.197400        16  47.729200        12
+47.210000        25  47.738900        13
+47.247400        17  47.750900         6
+47.299900         9  47.770800         7
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   1324.72    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  long
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                     -121.908077    Sum Observations        -3169.610000
+Std Deviation               0.355434    Variance                    0.126334
+Skewness                    0.111490    Kurtosis                   -1.361590
+Uncorrected SS         386404.218038    Corrected SS                3.158342
+Coeff Variation            -0.291559    Std Error Mean              0.069706
+
+          Basic Statistical Measures          
+
+Location               Variability            
+--------  -----------  -------------  --------
+Mean      -121.908077  Std Deviation  0.355434
+Median    -121.906500  Variance       0.126334
+Mode                .  Range          1.088000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min      -122.448000
+1%          -122.448000
+5%          -122.430000
+10%         -122.391000
+25% Q1      -122.183000
+50% Median  -121.906500
+75% Q3      -121.532000
+90%         -121.440000
+95%         -121.384000
+99%         -121.360000
+100% Max    -121.360000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+-122.448000         2  -121.466000        10
+-122.430000        11  -121.449000         6
+-122.391000         5  -121.440000        16
+-122.305000         3  -121.384000        17
+-122.255000        13  -121.360000        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -1748.88    Pr > |t|    <.0001
+                                    Sign           M       -13    Pr >= |M|   <.0001
+                                    Signed Rank    S    -175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  sqft_living15
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                     2550.538462    Sum Observations        66314.000000
+Std Deviation            1374.311180    Variance              1888731.218462
+Skewness                    1.210317    Kurtosis                    2.310493
+Uncorrected SS        216354688.000000    Corrected SS          47218280.461538
+Coeff Variation            53.883178    Std Error Mean            269.524597
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      2550.538462  Std Deviation     1374.311180
+Median    2323.500000  Variance       1888731.218462
+Mode                .  Range             6134.000000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min       666.000000
+1%           666.000000
+5%           730.000000
+10%         1061.000000
+25% Q1      1567.000000
+50% Median  2323.500000
+75% Q3      3100.000000
+90%         4246.000000
+95%         4646.000000
+99%         6800.000000
+100% Max    6800.000000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+ 666.000000        20  3878.000000         4
+ 730.000000        16  4025.000000        11
+1061.000000        17  4246.000000        14
+1169.000000        23  4646.000000         6
+1234.000000        10  6800.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.463101    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  sqft_lot15
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                    57920.961538    Sum Observations      1505945.000000
+Std Deviation           93961.206212    Variance              8828708272.758461
+Skewness                    4.462565    Kurtosis                   21.561276
+Uncorrected SS        307943489243.000000    Corrected SS          220717706818.961517
+Coeff Variation           162.223146    Std Error Mean          18427.308615
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      57920.961538  Std Deviation       93961.206212
+Median    38437.500000  Variance       8828708272.758461
+Mode                 .  Range              498344.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min        1656.000000
+1%            1656.000000
+5%            2504.000000
+10%          10804.000000
+25% Q1       18170.000000
+50% Median   38437.500000
+75% Q3       67758.000000
+90%          77397.000000
+95%          87328.000000
+99%         500000.000000
+100% Max    500000.000000
+
+             Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs          Value       Obs
+------------  --------  -------------  --------
+ 1656.000000         9   75532.000000        19
+ 2504.000000         6   76084.000000        14
+10804.000000         3   77397.000000        23
+11500.000000        26   87328.000000        11
+12005.000000        10  500000.000000        25
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.143213    Pr > |t|    0.0043
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                    Stem Leaf                     #  Boxplot
+                 13 |3                      1   
+                 14 |                       0   
+                 15 |                       0   
+                 16 |                       0   
+                 17 |                       0   
+                 18 |                       0   
+                 19 |                       0   
+                 20 |6                      1   
+                 21 |                       0   
+                 22 |                       0   
+                 23 |5                      1   
+                 24 |                       0   
+                 25 |                       0   
+                 26 |                       0   
+                 27 |                       0   
+                 28 |1                      1   
+                 29 |                       0   
+                 30 |3                      1   
+                 31 |                       0   
+                 32 |7                      1   
+                 33 |                       0   
+                 34 |                       0   
+                 35 |                       0   
+                 36 |                       0   
+                 37 |4                      1  |
+                 38 |                       0  |
+                 39 |                       0  |
+                 40 |                       0  |
+                 41 |                       0  |
+                 42 |                       0  |
+                 43 |                       0  |
+                 44 |                       0  |
+                 45 |                       0  |
+                 46 |                       0  |
+                 47 |3                      1  |
+                 48 |0                      1  |
+                 49 |1                      1  |
+                 50 |                       0  |
+                 51 |                       0  |
+                 52 |                       0  |
+                 53 |                       0  |
+                 54 |                       0  |
+                 55 |6                      1  |
+                 56 |5                      1  |
+                 57 |9                      1  |
+                 58 |                       0  +
+                 59 |3                      1  +
+                 60 |                       0  |
+                 61 |2                      1  |
+                 62 |                       0  |
+                 63 |                       0  |
+                 64 |                       0  |
+                 65 |8                      1  |
+                 66 |                       0  |
+                 67 |                       0  |
+                 68 |                       0  |
+                 69 |                       0  |
+                 70 |4                      1  |
+                 71 |                       0  |
+                 72 |4                      1  |
+                 73 |                       0  |
+                 74 |6                      1  |
+                 75 |                       0  |
+                 76 |                       0  |
+                 77 |                       0  |
+                 78 |                       0  |
+                 79 |                       0  |
+                 80 |                       0  |
+                 81 |                       0  |
+                 82 |                       0  |
+                 83 |                       0  |
+                 84 |                       0  |
+                 85 |                       0  |
+                 86 |                       0  |
+                 87 |                       0  |
+                 88 |                       0  |
+                 89 |                       0  |
+                 90 |8                      1  |
+                 91 |                       0   
+                 92 |                       0   
+                 93 |                       0   
+                 94 |                       0   
+                 95 |                       0   
+                 96 |                       0   
+                 97 |                       0   
+                 98 |89                     2   
+                 99 |2899                   4   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 100000000
+
+
+
+                      Schematic Plots
+        Variable=id
+           |     +-----+
+           |     |     |
+        1338258951-----*-----9999999002   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+9999999002+                                 ** * *+*    *
+          |                                *   ++
+          |                                 +++
+          |                               ++
+          |                            **+*
+          |                          +*+
+          |                        +**
+          |                     ++**
+          |                   *+**
+          |                 +*
+          |              ++**
+          |            *+*
+          |          *+
+1338258951+     * +++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                 24 |1                      1   
+                 25 |                       0   
+                 26 |                       0   
+                 27 |                       0   
+                 28 |                       0   
+                 29 |4                      1   
+                 30 |                       0   
+                 31 |                       0   
+                 32 |3                      1   
+                 33 |                       0   
+                 34 |6                      1   
+                 35 |                       0   
+                 36 |18                     2   
+                 37 |                       0   
+                 38 |                       0   
+                 39 |                       0   
+                 40 |                       0   
+                 41 |                       0   
+                 42 |                       0   
+                 43 |                       0   
+                 44 |                       0   
+                 45 |4                      1  |
+                 46 |9                      1  |
+                 47 |                       0  |
+                 48 |                       0  |
+                 49 |                       0  |
+                 50 |                       0  |
+                 51 |1                      1  |
+                 52 |6                      1  |
+                 53 |38                     2  |
+                 54 |2                      1  +
+                 55 |79                     2  +
+                 56 |                       0  |
+                 57 |                       0  |
+                 58 |                       0  |
+                 59 |                       0  |
+                 60 |                       0  |
+                 61 |                       0  |
+                 62 |6                      1  |
+                 63 |                       0  |
+                 64 |0                      1  |
+                 65 |4                      1  |
+                 66 |3                      1  |
+                 67 |1                      1   
+                 68 |                       0   
+                 69 |                       0   
+                 70 |                       0   
+                 71 |9                      1   
+                 72 |                       0   
+                 73 |                       0   
+                 74 |                       0   
+                 75 |                       0   
+                 76 |                       0   
+                 77 |                       0   
+                 78 |                       0   
+                 79 |                       0   
+                 80 |                       0   
+                 81 |                       0   
+                 82 |                       0   
+                 83 |6                      1   
+                 84 |                       0   
+                 85 |                       0   
+                 86 |                       0   
+                 87 |2                      1   
+                 88 |                       0   
+                 89 |                       0   
+                 90 |                       0   
+                 91 |                       0   
+                 92 |                       0   
+                 93 |                       0   
+                 94 |                       0   
+                 95 |                       0   
+                 96 |7                      1   
+                 97 |                       0   
+                 98 |                       0   
+                 99 |                       0   
+                100 |                       0  *
+                101 |                       0  *
+                102 |                       0  *
+                103 |8                      1  *
+                104 |                       0  *
+                105 |                       0  *
+                106 |                       0  *
+                107 |                       0  *
+                108 |                       0  *
+                109 |                       0  *
+                110 |                       0  *
+                111 |                       0  *
+                112 |                       0  *
+                113 |                       0  *
+                114 |                       0  *
+                115 |                       0  *
+                116 |                       0  *
+                117 |                       0  *
+                118 |                       0  *
+                119 |                       0  *
+                120 |                       0  *
+                121 |                       0  *
+                122 |                       0  *
+                123 |                       0  *
+                124 |                       0  *
+                125 |                       0  *
+                126 |                       0  *
+                127 |                       0  *
+                128 |                       0  *
+                129 |                       0  *
+                130 |                       0  *
+                131 |                       0  *
+                132 |                       0  *
+                133 |                       0  *
+                134 |                       0  *
+                135 |                       0  *
+                136 |                       0  *
+                137 |                       0  *
+                138 |                       0  *
+                139 |                       0  *
+                140 |                       0  *
+                141 |                       0  *
+                142 |                       0  *
+                143 |                       0  *
+                144 |                       0  *
+                145 |                       0  *
+                146 |                       0  *
+                147 |                       0  *
+                148 |                       0  *
+                149 |                       0  *
+                150 |                       0  *
+                151 |                       0  *
+                152 |                       0  *
+                153 |                       0  *
+                154 |                       0  *
+                155 |                       0  *
+                156 |                       0  *
+                157 |                       0  *
+                158 |                       0  *
+                159 |                       0  *
+                160 |                       0  *
+                161 |                       0  *
+                162 |                       0  *
+                163 |                       0  *
+                164 |                       0  *
+                165 |                       0  *
+                166 |                       0  *
+                167 |                       0  *
+                168 |                       0  *
+                169 |                       0  *
+                170 |                       0  *
+                171 |                       0  *
+                172 |                       0  *
+                173 |                       0  *
+                174 |                       0  *
+                175 |                       0  *
+                176 |                       0  *
+                177 |                       0  *
+                178 |                       0  *
+                179 |                       0  *
+                180 |                       0  *
+                181 |                       0  *
+                182 |                       0  *
+                183 |                       0  *
+                184 |                       0  *
+                185 |                       0  *
+                186 |                       0  *
+                187 |                       0  *
+                188 |                       0  *
+                189 |                       0  *
+                190 |                       0  *
+                191 |                       0  *
+                192 |                       0  *
+                193 |                       0  *
+                194 |                       0  *
+                195 |                       0  *
+                196 |                       0  *
+                197 |                       0  *
+                198 |                       0  *
+                199 |                       0  *
+                200 |                       0  *
+                201 |                       0  *
+                202 |                       0  *
+                203 |                       0  *
+                204 |                       0  *
+                205 |                       0  *
+                206 |                       0  *
+                207 |                       0  *
+                208 |                       0  *
+                209 |                       0  *
+                210 |                       0  *
+                211 |                       0  *
+                212 |                       0  *
+                213 |                       0  *
+                214 |                       0  *
+                215 |                       0  *
+                216 |                       0  *
+                217 |                       0  *
+                218 |                       0  *
+                219 |                       0  *
+                220 |0                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 10000
+
+
+
+                      Schematic Plots
+        Variable=price
+           |     +-----+
+           |     |     |
+        241968-----*-----967016   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+   2200000+                                             *
+          |
+          |
+          |
+          |                                                 ++
+          |                                             ++++
+          |                                         ++++
+          |                                     ++++
+          |                                 ++++ * *
+          |                             ++++ * *
+          |                         ++*** ***
+          |                   * ******
+          |            * * ***++
+    241968+     *    *  ++++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  1 |00                     2   
+                  2 |0000                   4   
+                  3 |000000000              9  +
+                  4 |000000                 6   
+                  5 |00                     2   
+                  6 |00                     2  *
+                  7 |                       0  *
+                  8 |0                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=bedrooms
+           |     +-----+
+           |     |     |
+        2-----*-----5   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+         8+                                             *
+          |                                                 ++
+          |                                             ++++
+          |                                          +++
+          |                                      *+*+
+          |                                   ++++
+          |                                ++* *
+          |                           ***+***
+          |                         +++
+          |                  ** ******
+          |                  ++++
+          |            * *+**
+          |           ++++
+         1+     *  ++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  1 |00577777               8   
+                  2 |0000222555            10  +
+                  3 |0000555                7   
+                  4 |5                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=bathrooms
+           |     +-----+
+           |     |     |
+        1-----*-----4.5   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+       4.5+                                             *    +
+          |                                              ++++
+          |                                           +++
+          |                                        +++
+          |                                    *+*+*
+          |                                 ++++
+          |                              +****
+          |                           ***
+          |                        +**
+          |                    +****
+          |              * ****
+          |            * +++
+          |           +++
+         1+     * +++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  6 |12                     2   
+                  7 |                       0   
+                  8 |                       0   
+                  9 |2                      1   
+                 10 |1                      1   
+                 11 |                       0   
+                 12 |                       0   
+                 13 |7                      1   
+                 14 |                       0   
+                 15 |8                      1   
+                 16 |5                      1   
+                 17 |                       0  |
+                 18 |56                     2  |
+                 19 |                       0  |
+                 20 |                       0  |
+                 21 |77                     2  |
+                 22 |                       0  |
+                 23 |                       0  +
+                 24 |024                    3  +
+                 25 |                       0  |
+                 26 |3                      1  |
+                 27 |266                    3  |
+                 28 |7                      1  |
+                 29 |                       0  |
+                 30 |                       0  |
+                 31 |                       0  |
+                 32 |0                      1   
+                 33 |                       0   
+                 34 |7                      1   
+                 35 |                       0   
+                 36 |                       0   
+                 37 |                       0   
+                 38 |                       0   
+                 39 |                       0   
+                 40 |                       0   
+                 41 |                       0   
+                 42 |3                      1   
+                 43 |58                     2   
+                 44 |                       0   
+                 45 |                       0   
+                 46 |                       0   
+                 47 |                       0   
+                 48 |                       0   
+                 49 |                       0   
+                 50 |                       0   
+                 51 |3                      1   
+                 52 |                       0   
+                 53 |                       0   
+                 54 |                       0   
+                 55 |                       0  *
+                 56 |                       0  *
+                 57 |                       0  *
+                 58 |                       0  *
+                 59 |                       0  *
+                 60 |                       0  *
+                 61 |                       0  *
+                 62 |                       0  *
+                 63 |                       0  *
+                 64 |                       0  *
+                 65 |                       0  *
+                 66 |                       0  *
+                 67 |                       0  *
+                 68 |                       0  *
+                 69 |                       0  *
+                 70 |                       0  *
+                 71 |                       0  *
+                 72 |                       0  *
+                 73 |                       0  *
+                 74 |4                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 100
+
+
+
+                      Schematic Plots
+        Variable=sqft_living
+           |     +-----+
+           |     |     |
+        613-----*-----5132   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      7440+                                             *
+          |
+          |                                                +++
+          |                                             +++
+          |                                        *++++
+          |                                      +++
+          |                                  *+*+*
+          |                               +++
+          |                            +++ **
+          |                        ++**** *
+          |                     +****
+          |                 ***+*
+          |            * *+*
+       613+     *    *+++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |12                     2   
+                  1 |023699                 6   
+                  2 |157                    3  |
+                  3 |35                     2  +
+                  4 |47                     2  +
+                  5 |006                    3  |
+                  6 |379                    3  |
+                  7 |3445                   4   
+                  8 |                       0   
+                  9 |                       0   
+                 10 |                       0   
+                 11 |                       0   
+                 12 |                       0   
+                 13 |                       0   
+                 14 |                       0  *
+                 15 |                       0  *
+                 16 |                       0  *
+                 17 |                       0  *
+                 18 |                       0  *
+                 19 |                       0  *
+                 20 |                       0  *
+                 21 |                       0  *
+                 22 |                       0  *
+                 23 |                       0  *
+                 24 |                       0  *
+                 25 |                       0  *
+                 26 |                       0  *
+                 27 |                       0  *
+                 28 |                       0  *
+                 29 |                       0  *
+                 30 |                       0  *
+                 31 |                       0  *
+                 32 |                       0  *
+                 33 |                       0  *
+                 34 |                       0  *
+                 35 |                       0  *
+                 36 |                       0  *
+                 37 |                       0  *
+                 38 |                       0  *
+                 39 |                       0  *
+                 40 |                       0  *
+                 41 |                       0  *
+                 42 |                       0  *
+                 43 |                       0  *
+                 44 |                       0  *
+                 45 |                       0  *
+                 46 |                       0  *
+                 47 |                       0  *
+                 48 |                       0  *
+                 49 |                       0  *
+                 50 |                       0  *
+                 51 |                       0  *
+                 52 |                       0  *
+                 53 |3                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 10000
+
+
+
+                      Schematic Plots
+        Variable=sqft_lot
+           |     +-----+
+           |     |     |
+        1942-----*-----75668   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    533610+                                             *
+          |
+          |
+          |
+          |
+          |
+          |                                              +++++
+          |                                          ++++
+          |                                      ++++
+          |                                  ++++
+          |                              ++++
+          |                          ++++ **** * * *
+          |                      ********
+      1942+     *    * * * ****+*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  1 |00000000555555555     17  +
+                  2 |0000555                7   
+                  3 |00                     2   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=floors
+           |     +-----+
+           |     |     |
+        1-----*-----3   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+         3+                                        *    *++
+          |                                           +++
+          |                                         ++
+          |                                  * * *++
+          |                                    ++
+          |                                 +++
+          |                             * ***
+          |                             ++
+          |                          +++
+          |                        ++
+          |                     ********
+          |                   ++
+          |                +++
+         1+     *    * * *+****
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |000000000000000000000000  24  *
+                  1 |00                     2  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=waterfront
+           |     +-----+
+           |     |     |
+        0-----*-----0   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+         1+                                        *    *
+          |
+          |
+          |                                                  +
+          |                                               +++
+          |                                            +++
+          |                                         +++
+          |                                      +++
+          |                                   +++
+          |                                 ++
+          |                              +++
+          |                           +++
+          |                        +++
+         0+     *    * * * **** ********* **** * *
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0000000000000000      16  +
+                  1 |0000                   4   
+                  2 |00                     2   
+                  3 |00                     2  *
+                  4 |00                     2  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=view
+           |     +-----+
+           |     |     |
+        0-----*-----2   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+         4+                                        *    *  +++
+          |                                              ++
+          |                                            ++
+          |                                    * *  +++
+          |                                       ++
+          |                                     ++
+          |                                 **++
+          |                                ++
+          |                              ++
+          |                           +++
+          |                         ++ ** **
+          |                       ++
+          |                    +++
+         0+     *    * * * **** *******
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  1 |0000                   4   
+                  2 |000                    3  +
+                  3 |00000000000000        14   
+                  4 |000                    3   
+                  5 |00                     2  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=condition
+           |     +-----+
+           |     |     |
+        1-----*-----4   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+         5+                                        *   +*+
+          |                                         +++
+          |                                      +++
+          |                                  *+*+*
+          |                                 ++
+          |                              +++
+          |                   * ********* ***
+          |                        +++
+          |                     +++
+          |                  +++
+          |                ***
+          |             +++
+          |          +++
+         1+     * +++* * *
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  4 |00                     2   
+                  5 |00000                  5  |
+                  6 |0                      1  |
+                  7 |0000                   4  +
+                  8 |000                    3  +
+                  9 |000                    3  |
+                 10 |000                    3   
+                 11 |0                      1   
+                 12 |0000                   4   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=grade
+           |     +-----+
+           |     |     |
+        4-----*-----12   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+        12+                                    * * *+   *
+          |                                     +++
+          |                                  *++
+          |                               ***+
+          |                              +++
+          |                           ***
+          |                         **+
+          |                       +++
+          |                     ****
+          |                   ++
+          |                +++*
+          |            * *+***
+          |            ++
+         4+     *   +*+
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  3 |8                      1   
+                  4 |                       0   
+                  5 |1                      1   
+                  6 |                       0   
+                  7 |                       0   
+                  8 |8                      1   
+                  9 |3                      1   
+                 10 |                       0   
+                 11 |69                     2   
+                 12 |1                      1  |
+                 13 |                       0  |
+                 14 |788                    3  |
+                 15 |                       0  |
+                 16 |5                      1  |
+                 17 |                       0  |
+                 18 |                       0  |
+                 19 |03                     2  +
+                 20 |5                      1  +
+                 21 |6                      1  |
+                 22 |                       0  |
+                 23 |12                     2  |
+                 24 |8                      1  |
+                 25 |                       0  |
+                 26 |5                      1  |
+                 27 |                       0  |
+                 28 |14                     2   
+                 29 |                       0   
+                 30 |                       0   
+                 31 |                       0   
+                 32 |0                      1   
+                 33 |00                     2   
+                 34 |                       0   
+                 35 |                       0   
+                 36 |                       0   
+                 37 |                       0   
+                 38 |                       0   
+                 39 |                       0   
+                 40 |                       0   
+                 41 |1                      1   
+                 42 |                       0   
+                 43 |                       0   
+                 44 |                       0   
+                 45 |                       0   
+                 46 |                       0   
+                 47 |                       0   
+                 48 |                       0   
+                 49 |                       0   
+                 50 |                       0   
+                 51 |                       0   
+                 52 |                       0  *
+                 53 |                       0  *
+                 54 |                       0  *
+                 55 |                       0  *
+                 56 |                       0  *
+                 57 |                       0  *
+                 58 |                       0  *
+                 59 |                       0  *
+                 60 |0                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 100
+
+
+
+                      Schematic Plots
+        Variable=sqft_above
+           |     +-----+
+           |     |     |
+        384-----*-----4110   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      6000+                                             *
+          |
+          |                                                +++
+          |                                             +++
+          |                                        *++++
+          |                                      +++
+          |                                  *+*+*
+          |                               +**
+          |                           +**+*
+          |                       +****
+          |                   *+***
+          |                ***+
+          |            *+*+
+       384+     *   +*++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0                      1   
+                  1 |                       0   
+                  2 |                       0   
+                  3 |                       0   
+                  4 |3                      1   
+                  5 |                       0   
+                  6 |                       0   
+                  7 |                       0   
+                  8 |1                      1   
+                  9 |1                      1   
+                 10 |                       0   
+                 11 |347                    3   
+                 12 |                       0  |
+                 13 |                       0  |
+                 14 |9                      1  |
+                 15 |                       0  |
+                 16 |2                      1  |
+                 17 |1                      1  |
+                 18 |0                      1  |
+                 19 |                       0  |
+                 20 |                       0  |
+                 21 |                       0  |
+                 22 |9                      1  |
+                 23 |                       0  |
+                 24 |                       0  |
+                 25 |                       0  |
+                 26 |                       0  |
+                 27 |6                      1  |
+                 28 |                       0  |
+                 29 |                       0  |
+                 30 |                       0  |
+                 31 |                       0  +
+                 32 |                       0  +
+                 33 |                       0  |
+                 34 |                       0  |
+                 35 |                       0  |
+                 36 |8                      1  |
+                 37 |9                      1  |
+                 38 |                       0  |
+                 39 |                       0  |
+                 40 |                       0  |
+                 41 |                       0  |
+                 42 |                       0  |
+                 43 |8                      1  |
+                 44 |                       0  |
+                 45 |                       0  |
+                 46 |                       0  |
+                 47 |                       0  |
+                 48 |                       0  |
+                 49 |                       0  |
+                 50 |                       0  |
+                 51 |6                      1  |
+                 52 |                       0  |
+                 53 |2                      1  |
+                 54 |                       0  |
+                 55 |                       0  |
+                 56 |                       0  |
+                 57 |                       0  |
+                 58 |                       0  |
+                 59 |                       0  |
+                 60 |                       0  |
+                 61 |                       0  |
+                 62 |                       0  |
+                 63 |                       0  |
+                 64 |                       0  |
+                 65 |                       0  |
+                 66 |                       0  |
+                 67 |                       0  |
+                 68 |                       0  |
+                 69 |                       0  |
+                 70 |2                      1  |
+                 71 |4                      1   
+                 72 |                       0   
+                 73 |                       0   
+                 74 |                       0   
+                 75 |                       0   
+                 76 |                       0   
+                 77 |                       0   
+                 78 |                       0   
+                 79 |1                      1   
+                 80 |                       0   
+                 81 |                       0   
+                 82 |                       0   
+                 83 |                       0   
+                 84 |                       0   
+                 85 |                       0   
+                 86 |                       0   
+                 87 |                       0   
+                 88 |                       0   
+                 89 |                       0   
+                 90 |                       0   
+                 91 |                       0   
+                 92 |                       0   
+                 93 |                       0   
+                 94 |1                      1   
+                 95 |                       0   
+                 96 |                       0   
+                 97 |                       0   
+                 98 |                       0   
+                 99 |                       0   
+                100 |                       0   
+                101 |                       0   
+                102 |                       0   
+                103 |                       0   
+                104 |                       0   
+                105 |                       0   
+                106 |                       0   
+                107 |                       0   
+                108 |                       0   
+                109 |                       0   
+                110 |                       0   
+                111 |                       0   
+                112 |                       0   
+                113 |                       0   
+                114 |                       0   
+                115 |                       0   
+                116 |                       0   
+                117 |                       0   
+                118 |                       0   
+                119 |                       0   
+                120 |                       0   
+                121 |                       0   
+                122 |                       0   
+                123 |                       0   
+                124 |                       0   
+                125 |                       0   
+                126 |                       0   
+                127 |                       0   
+                128 |                       0   
+                129 |                       0   
+                130 |                       0   
+                131 |                       0   
+                132 |                       0   
+                133 |                       0   
+                134 |                       0   
+                135 |                       0   
+                136 |                       0   
+                137 |                       0   
+                138 |                       0   
+                139 |                       0   
+                140 |                       0   
+                141 |1                      1   
+                142 |                       0   
+                143 |                       0   
+                144 |0                      1   
+                145 |                       0   
+                146 |                       0   
+                147 |                       0   
+                148 |                       0   
+                149 |                       0   
+                150 |                       0   
+                151 |1                      1   
+                152 |                       0   
+                153 |                       0   
+                154 |                       0   
+                155 |                       0   
+                156 |                       0   
+                157 |                       0   
+                158 |                       0   
+                159 |                       0   
+                160 |                       0   
+                161 |                       0  *
+                162 |                       0  *
+                163 |                       0  *
+                164 |                       0  *
+                165 |                       0  *
+                166 |                       0  *
+                167 |                       0  *
+                168 |                       0  *
+                169 |                       0  *
+                170 |                       0  *
+                171 |                       0  *
+                172 |                       0  *
+                173 |                       0  *
+                174 |                       0  *
+                175 |                       0  *
+                176 |                       0  *
+                177 |                       0  *
+                178 |                       0  *
+                179 |                       0  *
+                180 |                       0  *
+                181 |                       0  *
+                182 |4                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 10
+
+
+
+                      Schematic Plots
+        Variable=sqft_basement
+           |     +-----+
+           |     |     |
+        0-----*-----1511   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      1824+                                             *   ++
+          |                                               ++
+          |                                        *   +++
+          |                                    * *  +++
+          |                                       ++
+          |                                    +++
+          |                                 +*+
+          |                               ++*
+          |                            +++**
+          |                         +++**
+          |                      +++***
+          |                    ++  **
+          |            * * **** ***
+         0+     *    *   +++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+               1909 |0                      1   
+               1910 |                       0   
+               1911 |0                      1   
+               1912 |                       0   
+               1913 |                       0   
+               1914 |0                      1   
+               1915 |                       0   
+               1916 |                       0   
+               1917 |                       0   
+               1918 |                       0   
+               1919 |                       0   
+               1920 |                       0   
+               1921 |                       0   
+               1922 |                       0   
+               1923 |                       0   
+               1924 |                       0   
+               1925 |0                      1   
+               1926 |                       0   
+               1927 |                       0   
+               1928 |0                      1   
+               1929 |                       0   
+               1930 |                       0   
+               1931 |                       0   
+               1932 |                       0   
+               1933 |0                      1   
+               1934 |                       0   
+               1935 |                       0   
+               1936 |                       0   
+               1937 |                       0   
+               1938 |                       0   
+               1939 |                       0   
+               1940 |0                      1  |
+               1941 |                       0  |
+               1942 |                       0  |
+               1943 |                       0  |
+               1944 |0                      1  |
+               1945 |0                      1  |
+               1946 |                       0  |
+               1947 |                       0  |
+               1948 |0                      1  |
+               1949 |                       0  |
+               1950 |                       0  |
+               1951 |0                      1  |
+               1952 |0                      1  |
+               1953 |                       0  |
+               1954 |0                      1  +
+               1955 |00                     2  |
+               1956 |                       0  |
+               1957 |                       0  |
+               1958 |                       0  |
+               1959 |                       0  |
+               1960 |                       0  |
+               1961 |                       0  |
+               1962 |0                      1  |
+               1963 |                       0  |
+               1964 |                       0  |
+               1965 |                       0  |
+               1966 |                       0  |
+               1967 |                       0  |
+               1968 |                       0  |
+               1969 |                       0  |
+               1970 |                       0  |
+               1971 |                       0  |
+               1972 |                       0  |
+               1973 |                       0  |
+               1974 |0                      1  |
+               1975 |                       0  |
+               1976 |                       0  |
+               1977 |                       0  |
+               1978 |                       0  |
+               1979 |                       0  |
+               1980 |                       0  |
+               1981 |                       0  |
+               1982 |0                      1  |
+               1983 |                       0  |
+               1984 |                       0  |
+               1985 |00                     2   
+               1986 |                       0   
+               1987 |                       0   
+               1988 |0                      1   
+               1989 |                       0   
+               1990 |                       0   
+               1991 |0                      1   
+               1992 |                       0   
+               1993 |                       0   
+               1994 |                       0   
+               1995 |                       0   
+               1996 |                       0   
+               1997 |                       0   
+               1998 |                       0   
+               1999 |0                      1   
+               2000 |                       0   
+               2001 |                       0   
+               2002 |                       0   
+               2003 |                       0   
+               2004 |                       0   
+               2005 |                       0   
+               2006 |0                      1   
+               2007 |                       0   
+               2008 |                       0   
+               2009 |                       0   
+               2010 |0                      1   
+               2011 |                       0   
+               2012 |                       0   
+               2013 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=yr_built
+           |     +-----+
+           |     |     |
+        1909-----*-----2013   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      2013+                                        *+++ *
+          |                                      *++
+          |                                    *++
+          |                               ****+
+          |                             * +++
+          |                            *++
+          |                          +*
+          |                       ++**
+          |                     ****
+          |                  **+
+          |                +*
+          |             +*+*
+          |          ++*
+      1909+     *  ++*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |0000000000000000000000  22  *
+                  1 |                       0  *
+                  2 |                       0  *
+                  3 |                       0  *
+                  4 |                       0  *
+                  5 |                       0  *
+                  6 |                       0  *
+                  7 |                       0  *
+                  8 |                       0  *
+                  9 |                       0  *
+                 10 |                       0  *
+                 11 |                       0  *
+                 12 |                       0  *
+                 13 |                       0  *
+                 14 |                       0  *
+                 15 |                       0  *
+                 16 |                       0  *
+                 17 |                       0  *
+                 18 |                       0  *
+                 19 |89                     2  *
+                 20 |01                     2  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 100
+
+
+
+                      Schematic Plots
+        Variable=yr_renovated
+           |     +-----+
+           |     |     |
+        0-----*-----0   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      2010+                                    * * *    *  ++
+          |                                             +++
+          |                                           ++
+          |                                         ++
+          |                                       ++
+          |                                     ++
+          |                                   ++
+          |                                 ++
+          |                               ++
+          |                             ++
+          |                           ++
+          |                        +++
+          |                      ++
+         0+     *    * * * ****+********* ****
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+              98004 |0                      1   
+              98005 |                       0   
+              98006 |                       0   
+              98007 |                       0   
+              98008 |                       0   
+              98009 |                       0   
+              98010 |                       0   
+              98011 |                       0   
+              98012 |                       0   
+              98013 |                       0   
+              98014 |                       0   
+              98015 |                       0   
+              98016 |                       0   
+              98017 |                       0   
+              98018 |                       0   
+              98019 |0                      1   
+              98020 |                       0   
+              98021 |                       0   
+              98022 |00                     2   
+              98023 |                       0   
+              98024 |                       0   
+              98025 |                       0   
+              98026 |                       0   
+              98027 |                       0   
+              98028 |                       0   
+              98029 |                       0   
+              98030 |                       0   
+              98031 |                       0   
+              98032 |                       0   
+              98033 |0000                   4  |
+              98034 |                       0  |
+              98035 |                       0  |
+              98036 |                       0  |
+              98037 |                       0  |
+              98038 |                       0  |
+              98039 |                       0  |
+              98040 |                       0  |
+              98041 |                       0  |
+              98042 |000                    3  |
+              98043 |                       0  |
+              98044 |                       0  |
+              98045 |                       0  |
+              98046 |                       0  |
+              98047 |                       0  |
+              98048 |                       0  |
+              98049 |                       0  |
+              98050 |                       0  |
+              98051 |                       0  |
+              98052 |00                     2  +
+              98053 |0                      1  |
+              98054 |                       0  |
+              98055 |                       0  |
+              98056 |                       0  |
+              98057 |                       0  |
+              98058 |                       0  |
+              98059 |                       0  |
+              98060 |                       0  |
+              98061 |                       0  |
+              98062 |                       0  |
+              98063 |                       0  |
+              98064 |                       0  |
+              98065 |                       0  |
+              98066 |                       0  |
+              98067 |                       0  |
+              98068 |                       0  |
+              98069 |                       0  |
+              98070 |                       0  |
+              98071 |                       0  |
+              98072 |                       0  |
+              98073 |                       0  |
+              98074 |00                     2  |
+              98075 |                       0  |
+              98076 |                       0  |
+              98077 |                       0  |
+              98078 |                       0  |
+              98079 |                       0  |
+              98080 |                       0  |
+              98081 |                       0  |
+              98082 |                       0  |
+              98083 |                       0  |
+              98084 |                       0  |
+              98085 |                       0  |
+              98086 |                       0  |
+              98087 |                       0  |
+              98088 |                       0  |
+              98089 |                       0  |
+              98090 |                       0  |
+              98091 |                       0  |
+              98092 |                       0  |
+              98093 |                       0  |
+              98094 |                       0  |
+              98095 |                       0  |
+              98096 |                       0  |
+              98097 |                       0  |
+              98098 |                       0  |
+              98099 |                       0  |
+              98100 |                       0  |
+              98101 |                       0  |
+              98102 |                       0  |
+              98103 |00                     2  |
+              98104 |                       0  |
+              98105 |                       0  |
+              98106 |                       0  |
+              98107 |                       0  |
+              98108 |                       0  |
+              98109 |                       0  |
+              98110 |                       0  |
+              98111 |                       0  |
+              98112 |                       0  |
+              98113 |                       0  |
+              98114 |                       0  |
+              98115 |00                     2   
+              98116 |                       0   
+              98117 |0                      1   
+              98118 |                       0   
+              98119 |                       0   
+              98120 |                       0   
+              98121 |                       0   
+              98122 |                       0   
+              98123 |                       0   
+              98124 |                       0   
+              98125 |                       0   
+              98126 |0                      1   
+              98127 |                       0   
+              98128 |                       0   
+              98129 |                       0   
+              98130 |                       0   
+              98131 |                       0   
+              98132 |                       0   
+              98133 |                       0   
+              98134 |                       0   
+              98135 |                       0   
+              98136 |                       0   
+              98137 |                       0   
+              98138 |                       0   
+              98139 |                       0   
+              98140 |                       0   
+              98141 |                       0   
+              98142 |                       0   
+              98143 |                       0   
+              98144 |                       0   
+              98145 |                       0   
+              98146 |                       0   
+              98147 |                       0   
+              98148 |                       0   
+              98149 |                       0   
+              98150 |                       0   
+              98151 |                       0   
+              98152 |                       0   
+              98153 |                       0   
+              98154 |                       0   
+              98155 |                       0   
+              98156 |                       0   
+              98157 |                       0   
+              98158 |                       0   
+              98159 |                       0   
+              98160 |                       0   
+              98161 |                       0   
+              98162 |                       0   
+              98163 |                       0   
+              98164 |                       0   
+              98165 |                       0   
+              98166 |                       0   
+              98167 |                       0   
+              98168 |0                      1   
+              98169 |                       0   
+              98170 |                       0   
+              98171 |                       0   
+              98172 |                       0   
+              98173 |                       0   
+              98174 |                       0   
+              98175 |                       0   
+              98176 |                       0   
+              98177 |                       0   
+              98178 |                       0   
+              98179 |                       0   
+              98180 |                       0   
+              98181 |                       0   
+              98182 |                       0   
+              98183 |                       0   
+              98184 |                       0   
+              98185 |                       0   
+              98186 |                       0   
+              98187 |                       0   
+              98188 |                       0   
+              98189 |                       0   
+              98190 |                       0   
+              98191 |                       0   
+              98192 |                       0   
+              98193 |                       0   
+              98194 |                       0   
+              98195 |                       0   
+              98196 |                       0   
+              98197 |                       0   
+              98198 |000                    3   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=zipcode
+           |     +-----+
+           |     |     |
+        98004-----*-----98198   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+     98198+                                      * *   +*+
+          |                                          ++
+          |                                    *  +++
+          |                                     ++
+          |                                  +++
+          |                                +**
+          |                            **+**
+          |                           ++
+          |                        ++**
+          |                      ++
+          |                   ++*****
+          |                ****
+          |          * * *++
+     98004+     *      ++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                 47 |11222333333444445556667777  26  +
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=lat
+           |     +-----+
+           |     |     |
+        47.1741-----*-----47.7708   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+   47.7708+                                        * ++ *
+          |                                    * *+++
+          |                                  *  ++
+          |                                 *+++
+          |                                *+
+          |                            **+*
+          |                           ++
+          |                        ++**
+          |                      ++**
+          |                   ++***
+          |                ****
+          |              *++
+          |          * *+
+   47.1741+     *   +++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+               -123 |556677888889          12   
+               -122 |01112334555566        14   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=long
+           |     +-----+
+           |     |     |
+        -122.448-----*------121.36   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+   -121.36+                                        *+   *
+          |                                 ** *+*+
+          |                                *  ++
+          |                                 ++
+          |                             *+*+
+          |                           **+
+          |                         **+
+          |                       ++*
+          |                     ++ *
+          |                   ++ **
+          |                ++** *
+          |              *+**
+          |           +*+
+  -122.448+     *   +*
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  6 |6                      1   
+                  7 |3                      1   
+                  8 |                       0   
+                  9 |                       0   
+                 10 |6                      1   
+                 11 |6                      1   
+                 12 |3                      1   
+                 13 |                       0   
+                 14 |                       0   
+                 15 |36                     2   
+                 16 |5                      1  |
+                 17 |1                      1  |
+                 18 |                       0  |
+                 19 |                       0  |
+                 20 |4                      1  |
+                 21 |2                      1  |
+                 22 |6                      1  +
+                 23 |04                     2  +
+                 24 |                       0  |
+                 25 |                       0  |
+                 26 |3                      1  |
+                 27 |56                     2  |
+                 28 |2                      1  |
+                 29 |4                      1  |
+                 30 |                       0  |
+                 31 |0                      1   
+                 32 |6                      1   
+                 33 |                       0   
+                 34 |                       0   
+                 35 |                       0   
+                 36 |                       0   
+                 37 |                       0   
+                 38 |7                      1   
+                 39 |                       0   
+                 40 |2                      1   
+                 41 |                       0   
+                 42 |4                      1   
+                 43 |                       0   
+                 44 |                       0   
+                 45 |                       0   
+                 46 |4                      1   
+                 47 |                       0   
+                 48 |                       0   
+                 49 |                       0   
+                 50 |                       0   
+                 51 |                       0   
+                 52 |                       0   
+                 53 |                       0   
+                 54 |                       0  *
+                 55 |                       0  *
+                 56 |                       0  *
+                 57 |                       0  *
+                 58 |                       0  *
+                 59 |                       0  *
+                 60 |                       0  *
+                 61 |                       0  *
+                 62 |                       0  *
+                 63 |                       0  *
+                 64 |                       0  *
+                 65 |                       0  *
+                 66 |                       0  *
+                 67 |                       0  *
+                 68 |0                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 100
+
+
+
+                      Schematic Plots
+        Variable=sqft_living15
+           |     +-----+
+           |     |     |
+        666-----*-----4646   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      6800+                                             *
+          |
+          |                                                +++
+          |                                            ++++
+          |                                         +++
+          |                                      *+*
+          |                                  *+*+
+          |                               +++
+          |                           ++*+***
+          |                        +****
+          |                    ++****
+          |                 *** *
+          |            * *+*
+       666+     *    *+++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |12                     2   
+                  1 |012688                 6   
+                  2 |0358                   4  |
+                  3 |2                      1  +
+                  4 |45                     2  +
+                  5 |579                    3  |
+                  6 |37                     2  |
+                  7 |3567                   4   
+                  8 |7                      1   
+                  9 |                       0   
+                 10 |                       0   
+                 11 |                       0   
+                 12 |                       0   
+                 13 |                       0   
+                 14 |                       0  *
+                 15 |                       0  *
+                 16 |                       0  *
+                 17 |                       0  *
+                 18 |                       0  *
+                 19 |                       0  *
+                 20 |                       0  *
+                 21 |                       0  *
+                 22 |                       0  *
+                 23 |                       0  *
+                 24 |                       0  *
+                 25 |                       0  *
+                 26 |                       0  *
+                 27 |                       0  *
+                 28 |                       0  *
+                 29 |                       0  *
+                 30 |                       0  *
+                 31 |                       0  *
+                 32 |                       0  *
+                 33 |                       0  *
+                 34 |                       0  *
+                 35 |                       0  *
+                 36 |                       0  *
+                 37 |                       0  *
+                 38 |                       0  *
+                 39 |                       0  *
+                 40 |                       0  *
+                 41 |                       0  *
+                 42 |                       0  *
+                 43 |                       0  *
+                 44 |                       0  *
+                 45 |                       0  *
+                 46 |                       0  *
+                 47 |                       0  *
+                 48 |                       0  *
+                 49 |                       0  *
+                 50 |0                      1  *
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 10000
+
+
+
+                      Schematic Plots
+        Variable=sqft_lot15
+           |     +-----+
+           |     |     |
+        1656-----*-----87328   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+    500000+                                             *
+          |
+          |
+          |
+          |
+          |                                                  +
+          |                                              ++++
+          |                                          ++++
+          |                                      ++++
+          |                                  ++++
+          |                              ++++
+          |                          +++* **** * * *
+          |                     ********
+      1656+     *    * * * ****++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+

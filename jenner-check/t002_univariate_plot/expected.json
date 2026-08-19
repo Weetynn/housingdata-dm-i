@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T12:02:00Z",
+  "_captured_run_id": "r_f14fa19626fb475b8d626adfbca418bd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote house (26 rows, 21 columns).",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

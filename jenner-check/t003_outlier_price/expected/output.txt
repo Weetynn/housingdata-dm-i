@@ -1,0 +1,62 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                   635418.230769    Sum Observations      16520874.000000
+Std Deviation          376941.579261    Variance              142084954175.944611
+Skewness                    3.027703    Kurtosis                   11.980773
+Uncorrected SS        14049788382240.000000    Corrected SS          3552123854398.615234
+Coeff Variation            59.321807    Std Error Mean          73924.325698
+
+                Basic Statistical Measures                 
+
+Location                 Variability                       
+--------  -------------  -------------  -------------------
+Mean      635418.230769  Std Deviation        376941.579261
+Median    549776.500000  Variance       142084954175.944611
+Mode                  .  Range               1958032.000000
+
+ Quantiles (Definition 5) 
+
+Quantile          Estimate
+----------  --------------
+0% Min       241968.000000
+1%           241968.000000
+5%           294607.000000
+10%          323079.000000
+25% Q1       454495.000000
+50% Median   549776.500000
+75% Q3       671664.000000
+90%          967016.000000
+95%         1038325.000000
+99%         2200000.000000
+100% Max    2200000.000000
+
+              Extreme Observations               
+
+        Lowest                   Highest
+        Value       Obs           Value       Obs
+-------------  --------  --------------  --------
+241968.000000        20   836720.000000        11
+294607.000000        23   872371.000000        14
+323079.000000        16   967016.000000         4
+346738.000000        13  1038325.000000         6
+361621.000000        10  2200000.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.595523    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+  Obs  ObsNum  OutlierValue
+-----  ------  ------------
+    1       6       1038325
+    2      26       2200000
+

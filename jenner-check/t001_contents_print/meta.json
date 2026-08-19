@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_contents_print",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "12804d6e8d987d8fb2e25565f51e1f150e0d7a56",
+  "source_commit": "39aaa245218921e78ac244d2143cd4dd13f1c206",
+  "notes": "Lines 5-16 of the source: initial PROC PRINT + working copy + PROC CONTENTS on the house table. Original reads m_data.house (a local SAS Studio libname pointing at the King County Housing Kaggle CSV); substituted a 26-row synthetic sample matching the real 21-column schema (id/date/price/bedrooms/.../sqft_lot15). PROC options unchanged."
+}

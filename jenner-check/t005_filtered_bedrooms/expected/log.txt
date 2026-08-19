@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA house
+
+NOTE: Processing inline DATALINES (26 lines)
+
+NOTE: Read 26 rows from DATALINES.
+NOTE: Wrote house (26 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA filtered_bedrooms
+
+
+NOTE: Read 26 rows from house.
+NOTE: Wrote filtered_bedrooms (3 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=filtered_bedrooms
+
+NOTE: PROC PRINT completed: 3 observations printed, 21 variables

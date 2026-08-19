@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_filtered_bedrooms",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "12804d6e8d987d8fb2e25565f51e1f150e0d7a56",
+  "source_commit": "39aaa245218921e78ac244d2143cd4dd13f1c206",
+  "notes": "Lines 96-103 of the source: filtered_bedrooms, an IN-list subset (bedrooms in (6,7,8)) then PROC PRINT -- the same shape recurs for filtered_living and filtered_data later in the report. Original reads m_data.house; substituted the same 26-row synthetic sample as the other bundles, which includes a deliberate 8-bedroom row so the filter selects real matches (3 of 26 rows). Logic unchanged."
+}

@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T12:05:00Z",
+  "_captured_run_id": "r_b59a7f9f3fe44a78a42240869f747897",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote filtered_bedrooms (3 rows, 21 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 21 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

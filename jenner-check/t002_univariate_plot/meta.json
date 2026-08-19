@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_univariate_plot",
+  "source_file": "King County Housing Source Code.sas",
+  "source_blob_sha": "12804d6e8d987d8fb2e25565f51e1f150e0d7a56",
+  "source_commit": "39aaa245218921e78ac244d2143cd4dd13f1c206",
+  "notes": "Lines 19-20 of the source: PROC UNIVARIATE PLOT across all 21 variables of house. Original reads m_data.house; substituted the same 26-row synthetic sample as t001. Produces full moments/quantiles/extreme-observations tables per variable, matching the report's distribution-summary step. PROC options unchanged."
+}
